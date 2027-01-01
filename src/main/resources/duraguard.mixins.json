@@ -1,0 +1,7 @@
+{
+	"required": true,
+	"package": "com.yukasu.duraguard.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": ["GameModeMixin"],
+	"injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,11 @@
+{
+	"schemaVersion": 1,
+	"id": "duraguard-test",
+	"version": "1.0.0",
+	"name": "Durability Guard oyun içi test",
+	"environment": "client",
+	"entrypoints": {
+		"fabric-client-gametest": ["com.yukasu.duraguard.GuardGameTest"]
+	},
+	"depends": { "duraguard": "*" }
+}
